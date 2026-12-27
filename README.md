@@ -39,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3658-gcd-of-odd-and-even-sums](https://github.com/aslam8801/DSA_Problems/tree/master/3658-gcd-of-odd-and-even-sums) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/aslam8801/DSA_Problems/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/aslam8801/DSA_Problems/tree/master/3789-minimum-cost-to-acquire-required-items) |
+| [3894-traffic-signal-color](https://github.com/aslam8801/DSA_Problems/tree/master/3894-traffic-signal-color) |
 ## Recursion
 |  |
 | ------- |
@@ -255,6 +256,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/aslam8801/DSA_Problems/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/aslam8801/DSA_Problems/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/aslam8801/DSA_Problems/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3894-traffic-signal-color](https://github.com/aslam8801/DSA_Problems/tree/master/3894-traffic-signal-color) |
 ## Binary Search
 |  |
 | ------- |
@@ -462,6 +464,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2149-rearrange-array-elements-by-sign](https://github.com/aslam8801/DSA_Problems/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2295-replace-elements-in-an-array](https://github.com/aslam8801/DSA_Problems/tree/master/2295-replace-elements-in-an-array) |
 | [3842-toggle-light-bulbs](https://github.com/aslam8801/DSA_Problems/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/aslam8801/DSA_Problems/tree/master/3894-traffic-signal-color) |
 ## Combinatorics
 |  |
 | ------- |
