@@ -6,14 +6,13 @@ public:
         for(int x:nums){
             if(cnt == 0){
                 ele = x;
+                cnt = 1;
+            }else if(x == ele){
                 cnt += 1;
-            }else if(ele == x){
-                cnt++;
             }else{
-                cnt--;
+                cnt -= 1;
             }
         }
-
         return ele;
     }
 };
